@@ -28,9 +28,9 @@ architectures or build them from the ground up.
 
 ## Table of Content
 
-- [Introduction](./docs/Introduction.md)
-- [Building blocks](./docs/building-blocks/README.md)
-- [Agents communication](./docs/agents-communication/README.md)
-- [Traceability](./docs/traceability/README.md)
+- [Introduction](./src/docs/Introduction.md)
+- [Building blocks](./src/docs/building-blocks/README.md)
+- [Agents communication](./src/docs/agents-communication/README.md)
+- [Observability](./docs/observability/README.md)
 - [Security](./docs/security/README.md)
 - [Governance](./docs/governance/README.md)
